@@ -1,0 +1,146 @@
+/* Center the stopwatch on the page */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+}
+
+/* Dark mode styling */
+.dark-theme {
+    background-color: darkslategray;
+    color: white;
+}
+/* Stopwatch container */
+.stopwatch-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px gray;
+    text-align: center;
+    width: 80%;
+    max-width: 400px;
+}
+
+.dark-theme .stopwatch-box {
+    background-color: dimgray;
+}
+
+/* Timer display like a digital clock */
+.time-display {
+    font-size: 2.5em;
+    font-family: 'Courier New', monospace;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.dark-theme .time-display {
+    color: white;
+}
+
+/* Button layout with flexbox */
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* General button styling */
+button {
+    padding: 10px 20px;
+    font-size: 1em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Hover effect for buttons */
+button:hover {
+    opacity: 1.0;
+}
+
+/* Start button */
+#start {
+    background-color: forestgreen;
+    color: white;
+}
+#start:hover {
+  background-color: #34d058;   /* lighter green on hover */
+  transform: scale(1.05);
+}
+
+/* Stop button */
+#stop {
+    background-color: rgb(248, 8, 56);
+    color: white;
+}
+#stop:hover {
+  background-color: #ff4d5a;   /* lighter red on hover*/
+  transform: scale(1.05);
+}
+
+/* Reset button */
+#reset {
+    background-color: yellow;
+    color: black;
+}
+#reset:hover {
+  background-color: #ffd633;   /* brighter yellow on hover*/
+  transform: scale(1.05);
+}
+
+/* Lap button */
+#lap {
+    background-color: royalblue;
+    color: white;
+}
+#lap:hover {
+  background-color: #3399ff;   /* lighter blue */
+  transform: scale(1.05);
+}
+
+/* change theme button */
+#ChangeTheme {
+    background-color: rgb(10, 21, 32);
+    color: white;
+}
+#ChangeTheme:hover {
+  background-color: #343a40;   /* lighter grey */
+  transform: scale(1.05);
+}
+.dark-theme {
+  background-color: #000000;   /* pure black */
+  color: #ffffff;              /* pure white text */
+}
+/* Lap list styling */
+.lap-list {
+    margin-top: 20px;
+    text-align: left;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.lap-list div {
+    padding: 5px;
+    border-bottom: 1px solid lightgray;
+}
+
+.dark-theme .lap-list div {
+    border-bottom: 1px solid gray;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 600px) {
+    .time-display {
+        font-size: 2em;
+    }
+
+    button {
+        padding: 8px 15px;
+        font-size: 0.9em;
+    }
+}
